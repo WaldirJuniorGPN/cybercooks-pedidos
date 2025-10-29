@@ -2,7 +2,7 @@ spring:
   application:
     name: ms-pedidos
   datasource:
-    url: jdbc:mysql://localhost:3308/pedidos
+    url: jdbc:mysql://localhost:3308/ms_pedidos
     username: root
     password: root
     driver-class-name: com.mysql.cj.jdbc.Driver

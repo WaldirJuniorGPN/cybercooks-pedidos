@@ -6,7 +6,7 @@ services:
     container_name: mysql-pedidos
     environment:
       MYSQL_ROOT_PASSWORD: root
-      MYSQL_DATABASE: pedidos
+      MYSQL_DATABASE: ms_pedidos
     ports:
       - "3308:3306"
     volumes:
