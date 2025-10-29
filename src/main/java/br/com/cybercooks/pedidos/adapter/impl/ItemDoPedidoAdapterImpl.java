@@ -5,9 +5,11 @@ import br.com.cybercooks.pedidos.controller.dto.request.ItemDoPedidoRequest;
 import br.com.cybercooks.pedidos.model.ItemDoPedido;
 import br.com.cybercooks.pedidos.model.vos.Descricao;
 import br.com.cybercooks.pedidos.model.vos.Quantidade;
+import org.springframework.stereotype.Component;
 
 import java.util.List;
 
+@Component
 public class ItemDoPedidoAdapterImpl implements ItemDoPedidoAdapter {
 
     @Override

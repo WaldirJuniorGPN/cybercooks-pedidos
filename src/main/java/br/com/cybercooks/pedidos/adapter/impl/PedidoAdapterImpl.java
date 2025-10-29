@@ -15,7 +15,7 @@ import static br.com.cybercooks.pedidos.controller.dto.response.PedidoResponse.f
 @RequiredArgsConstructor
 public class PedidoAdapterImpl implements PedidoAdapter {
 
-    private ItemDoPedidoAdapter itemDoPedidoAdapter;
+    private final ItemDoPedidoAdapter itemDoPedidoAdapter;
 
     @Override
     public PedidoResponse pedidoToPedidoResponse(Pedido pedido) {
