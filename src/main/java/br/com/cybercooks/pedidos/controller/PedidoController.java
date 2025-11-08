@@ -74,7 +74,7 @@ public class PedidoController {
             summary = "Aprova o pagamento do Pedido",
             description = "Altera o status do pedido para PAGO"
     )
-    @PatchMapping("/{id}/status")
+    @PostMapping("/{id}/pago")
     public ResponseEntity<Void> aprovarPagamento(@PathVariable Long id) {
         service.aprovarPagamentoPedido(id);
 
